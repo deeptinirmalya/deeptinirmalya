@@ -1,5 +1,5 @@
 <p align="center">
   <img src="./portrait.svg"
-       width="400"
+       width="350"
        alt="Animated terminal portrait">
 </p>
